@@ -78,7 +78,7 @@ dependencies {
     implementation 'com.segment.analytics.kotlin:android:1.17.0'
 
     // Google Play Services
-    implementation 'com.google.android.gms:play-services-auth:21.3.0'
+    implementation 'com.google.android.gms:play-services-auth:22.0.0'
     implementation 'com.google.android.gms:play-services-auth-api-phone:18.1.0'
 
     // Testing
